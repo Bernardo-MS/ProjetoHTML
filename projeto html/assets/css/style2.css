@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    background-color: rgb(156, 185, 209);
+    color: black;
+
+}
+
+header{
+    background-color: beige;
+}
+
+
+header img {
+    height: 180px;
+    border-radius: 50%;    
+}
+
+
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+}
+
+
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.banner img{
+    width: 100%;
+    height: auto;
+}
+
+
+#produtos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: beige;
+
+}
+
+.produtos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    padding: 2rem;
+    background-color: beige;
+    text-align: center;
+    
+}
+
+.produtos img{
+    border-radius: 30%;
+    border: 2px solid black;
+
+}
+
+.produtos p{
+    color: rgb(0, 0, 0);
+    align-items: center;
+}
